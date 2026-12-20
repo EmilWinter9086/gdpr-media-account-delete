@@ -1,0 +1,11 @@
+[package]
+name = "gdpr-media-account-delete"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "account-deletion-service"
+path = "src/account_deletion_service.rs"
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] }
